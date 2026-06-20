@@ -1,7 +1,7 @@
-````md
+
 <div align="center">
 
-# 🌟 FitNess AI
+# FITNESS AI
 ### 🏋️ Intelligent Fitness Coaching Platform
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=25&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=700&lines=AI-Powered+Fitness+Experience;Voice+%2B+Vision+%2B+Workout+Tracking;Built+Through+Teamwork+and+Continuous+Learning" />
@@ -103,61 +103,6 @@ fitness-app/
 └── scripts/
 ````
 
----
-
-## ⚡ Getting Started
-
-### Prerequisites
-
-```bash
-Node.js
-pnpm
-Neon Database Account
-Groq API Key
-```
-
-### Installation
-
-```bash
-git clone https://github.com/YOUR_USERNAME/fitness-app.git
-
-cd fitness-app
-
-pnpm install
-```
-
-### Environment Variables
-
-Create a `.env` file:
-
-```env
-DATABASE_URL=your_database_url
-
-XAI_API_KEY=your_api_key
-
-AI_INTEGRATIONS_OPENAI_BASE_URL=https://api.x.ai/v1
-
-AI_INTEGRATIONS_OPENAI_API_KEY=your_api_key
-```
-
-### Run The Application
-
-```bash
-# API Server
-pnpm --filter @workspace/api-server run dev
-
-# Frontend
-pnpm --filter @workspace/fitness-app run dev
-```
-
-Open:
-
-```bash
-http://localhost:5173
-```
-
----
-
 ## 📱 Modules
 
 * 🏠 Home
@@ -208,19 +153,6 @@ This project was completed through collaborative teamwork. This repository highl
 
 ---
 
-## 👩‍🎓 Author
-
-### Pavithra S.P
-
-🎓 Aspiring Data Analyst & Technology Enthusiast
-
-🔗 GitHub: https://github.com/YOUR_USERNAME
-
----
-
-<div align="center">
-
-### ⭐ Thank you for visiting my repository!
 
 > *"Every expert was once a beginner who chose to keep learning."*
 
@@ -228,4 +160,3 @@ If you found this project interesting, consider giving it a ⭐.
 
 </div>
 ```
-
